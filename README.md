@@ -37,7 +37,7 @@ na auditoria; a demo continua rodando.
 context/              camadas de contexto editáveis (identidade.md, regras.yaml, tarefas/)
 knowledge/            base de conhecimento (Markdown + front matter)
 data/                 e-mails, mensagens Poli e preferências de reguladores (fictícios)
-docs/                 ARQUITETURA, ESTRUTURA_DE_CONTEXTO, CASOS_DE_USO, PLANO_DE_IMPLEMENTACAO
+docs/                 ARQUITETURA, ESTRUTURA_DE_CONTEXTO, CASOS_DE_USO, PLANO_DE_IMPLEMENTACAO, ROTEIRO_APRESENTACAO
                       + políticas internas do modelo (*.txt), usadas também como conhecimento
 src/sinistros/        ingestao, correlacao, memoria, conhecimento, contexto, regras, llm, orquestrador
 src/clients/          openai.ts (modelo do curso) e anthropic.ts (plataforma)
