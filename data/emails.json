@@ -1,0 +1,29 @@
+[
+  {
+    "id": "EML-001",
+    "recebido_em": "2026-12-01T09:12:00",
+    "de": "regulacao.auto@aurora-seguros.ficticio",
+    "para": "demandas@periciaagil.ficticio",
+    "assunto": "Nova demanda de análise - Sinistro SIN-2026-00123 - Colisão",
+    "corpo": "Prezados,\n\nSegue nova demanda de análise técnica.\n\nSinistro: SIN-2026-00123\nTipo: Colisão (automóvel)\nApólice: AUR-AUTO-778812\nSegurado: Marcos Vieira Tavares\nCPF: 123.456.789-09\nTelefone: (11) 98765-4321\nPlaca: ABC1D23\nRegulador: Fernanda Lopes\n\nEm anexo o aviso de sinistro.\n\nAtt,\nFernanda Lopes - Regulação Auto",
+    "anexos": ["aviso_sinistro_SIN-2026-00123.pdf"]
+  },
+  {
+    "id": "EML-002",
+    "recebido_em": "2026-12-01T14:40:00",
+    "de": "regulacao.patrimonial@aurora-seguros.ficticio",
+    "para": "demandas@periciaagil.ficticio",
+    "assunto": "Demanda SIN-2026-00124 - Alagamento residencial",
+    "corpo": "Boa tarde,\n\nSinistro: SIN-2026-00124\nTipo: Alagamento (residencial)\nApólice: AUR-RES-551020\nSegurado: Juliana Prado Rocha\nCPF: 987.654.321-00\nTelefone: (21) 99123-4567\nEndereço: Rua das Acácias, 45 - Niterói/RJ\nRegulador: Paulo Mendes\n\nSem anexos nesta mensagem; evidências virão pelo WhatsApp.\n\nPaulo Mendes",
+    "anexos": []
+  },
+  {
+    "id": "EML-003",
+    "recebido_em": "2026-12-02T08:05:00",
+    "de": "regulacao.patrimonial@aurora-seguros.ficticio",
+    "para": "demandas@periciaagil.ficticio",
+    "assunto": "Nova demanda SIN-2026-00125 - Danos elétricos",
+    "corpo": "Prezados,\n\nSinistro: SIN-2026-00125\nTipo: Danos elétricos\nApólice: AUR-RES-551877\nSegurado: Roberto Nunes Alves\nCPF: 111.222.333-96\nTelefone: (31) 98888-1234\nRegulador: Paulo Mendes\n\nAnexos: aviso e nota fiscal do equipamento.\n",
+    "anexos": ["aviso_sinistro_00125.pdf", "nota_fiscal_tv.pdf"]
+  }
+]
