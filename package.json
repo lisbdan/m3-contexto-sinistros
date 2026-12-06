@@ -2,14 +2,24 @@
   "name": "coders-university-pos-ia-m3",
   "version": "1.0.0",
   "scripts": {
-    "env:setup": "cp .env.example .env.local"
+    "env:setup": "cp .env.example .env.local",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\"",
+    "demo": "node --disable-warning=ExperimentalWarning src/demo.ts",
+    "demo:claude": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env.local src/demo.ts --claude",
+    "typecheck": "tsc -p ."
   },
   "type": "module",
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
     "duckdb": "^1.4.4",
-    "openai": "^6.45.0"
+    "openai": "^6.45.0",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@types/node": "^26.1.0"
+    "@types/node": "^26.1.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22.18"
   }
 }

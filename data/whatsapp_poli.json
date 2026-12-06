@@ -1,0 +1,17 @@
+[
+  {"id": "WPP-001", "recebido_em": "2026-12-01T10:02:00", "canal": "poli",
+   "contato": {"telefone": "+5511987654321", "nome": "Marcos"},
+   "mensagem": {"tipo": "image", "arquivo": "IMG_2031.jpg", "legenda": "fotos da batida, frente e lateral SIN-2026-00123"}},
+  {"id": "WPP-002", "recebido_em": "2026-12-01T10:05:00", "canal": "poli",
+   "contato": {"telefone": "+5511987654321", "nome": "Marcos"},
+   "mensagem": {"tipo": "document", "arquivo": "boletim_ocorrencia.pdf", "legenda": "segue o BO"}},
+  {"id": "WPP-003", "recebido_em": "2026-12-01T16:20:00", "canal": "poli",
+   "contato": {"telefone": "+5521991234567", "nome": "Juliana P."},
+   "mensagem": {"tipo": "image", "arquivo": "sala_alagada.jpg", "legenda": "fotos da sala e da cozinha, a água chegou a 40cm"}},
+  {"id": "WPP-004", "recebido_em": "2026-12-02T09:30:00", "canal": "poli",
+   "contato": {"telefone": "+5531977770000", "nome": "Desconhecido"},
+   "mensagem": {"tipo": "image", "arquivo": "foto.jpg", "legenda": "oi, mandando a foto do carro"}},
+  {"id": "WPP-005", "recebido_em": "2026-12-02T11:00:00", "canal": "poli",
+   "contato": {"telefone": "+5531900001111", "nome": "Oficina Centro"},
+   "mensagem": {"tipo": "document", "arquivo": "orcamento_ABC1D23.pdf", "legenda": "orçamento do veículo placa ABC-1D23"}}
+]

@@ -1,0 +1,53 @@
+# Camada de regras: aplicada em 3 momentos
+#   pre      -> antes de montar o contexto (entrada)
+#   contexto -> renderizada no prompt de sistema (instrução ao modelo)
+#   pos      -> validador da resposta do modelo (guarda-corpo determinístico)
+versao: "1.0"
+regras:
+  - id: R01
+    nome: Sigilo de dados pessoais (LGPD)
+    fase: [contexto, pos]
+    acao: corrigir          # mascara automaticamente
+    instrucao: Nunca exponha CPF, telefone ou e-mail completos. Use as formas mascaradas.
+  - id: R02
+    nome: Proibido prometer ou negar indenização
+    fase: [contexto, pos]
+    acao: bloquear          # resposta é descartada e substituída por versão segura
+    instrucao: Não afirme que o sinistro está coberto, aprovado, negado ou que será pago. Isso é decisão do regulador.
+    padroes:
+      - "(ser[áa]|vai ser|est[áa]) (indenizad|pag|aprovad|cobert|negad)"
+      - "tem cobertura garantida"
+      - "pode ficar tranquil"
+  - id: R03
+    nome: Dados obrigatórios por tipo de sinistro
+    fase: [pre, pos]
+    acao: corrigir          # anexa a lista de pendências se o modelo omitir
+    instrucao: Sempre que houver pendências no checklist do sinistro, liste-as.
+  - id: R04
+    nome: Citar a fonte do conhecimento
+    fase: [contexto, pos]
+    acao: corrigir
+    instrucao: Toda informação técnica ou de procedimento deve citar a fonte no formato [KB:<id>].
+  - id: R05
+    nome: Tom profissional
+    fase: [contexto, pos]
+    acao: corrigir
+    instrucao: Tom cordial e formal. Sem emojis, sem gírias, sem jargão interno com o segurado.
+  - id: R06
+    nome: Não vincular evidência sem correlação confiável
+    fase: [pre]
+    acao: bloquear
+    instrucao: Evidência só é vinculada a um sinistro com pontuação de correlação >= limiar; caso contrário vai para triagem humana.
+    limiar_correlacao: 0.7
+  - id: R07
+    nome: Não inventar (resposta ancorada)
+    fase: [contexto, pos]
+    acao: bloquear
+    instrucao: Se a base de conhecimento não trouxer a resposta, diga que não localizou e encaminhe ao analista.
+    limiar_relevancia: 0.3
+  - id: R08
+    nome: Formato por canal
+    fase: [contexto, pos]
+    acao: corrigir
+    instrucao: WhatsApp - até 600 caracteres, frases curtas. E-mail - saudação, corpo em tópicos e assinatura.
+    limite_whatsapp: 600

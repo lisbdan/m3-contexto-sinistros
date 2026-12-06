@@ -16,3 +16,6 @@ output
 # training data
 *.jsonl
 
+
+# memória gerada pela demo (a saída fica em demo/saida_demo.md)
+demo/memoria*/
