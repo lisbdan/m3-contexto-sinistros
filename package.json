@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "scripts": {
     "env:setup": "cp .env.example .env.local",
-    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\"",
-    "demo": "node --disable-warning=ExperimentalWarning src/demo.ts",
-    "demo:claude": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env.local src/demo.ts --claude",
+    "test": "node --import tsx --test \"tests/**/*.test.ts\"",
+    "demo": "tsx src/demo.ts",
+    "demo:claude": "tsx --env-file-if-exists=.env.local src/demo.ts --claude",
     "typecheck": "tsc -p ."
   },
   "type": "module",
@@ -17,9 +17,10 @@
   },
   "devDependencies": {
     "@types/node": "^26.1.0",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
   "engines": {
-    "node": ">=22.18"
+    "node": ">=22"
   }
 }

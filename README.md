@@ -12,7 +12,8 @@ WhatsApp (Sistema Poli)**. Todos os dados são fictícios (Perícia Ágil, Segur
   `[KB:id]` e diz "não localizei" quando não há base.
 
 ## Como rodar
-Requer Node.js 22.18 ou mais recente (executa `.ts` direto, como o restante do modelo).
+Requer Node.js 22 ou mais recente. Os scripts rodam os arquivos `.ts` com o [tsx](https://tsx.is), instalado pelo
+`npm install`, então funcionam mesmo em builds do Node sem suporte nativo a TypeScript (como o pacote `nodejs` do apt).
 
 ```bash
 npm install
